@@ -4,15 +4,15 @@ export default function Couple() {
       <div id="coupleInfo">
         <picture>
           <source
-            srcSet="/img/couple-large-l.webp"
+            srcSet="/img/couples-large-l.webp"
             media="(min-width: 800px)"
           />
           <source
-            srcSet="/img/couple-large-m.webp"
+            srcSet="/img/couples-large-m.webp"
             media="(min-width: 700px)"
           />
           <source
-            srcSet="/img/couple-large-s.webp"
+            srcSet="/img/couples-large-s.webp"
             media="(min-width: 520px)"
           />
           <img src="/img/couple-small.webp" alt="Foto do casal" />
